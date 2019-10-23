@@ -1,5 +1,5 @@
 # method: GET
-# url: /arrivals
+# url: /product/arrivals
 
 ### response:
 ```json
