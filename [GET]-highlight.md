@@ -1,3 +1,7 @@
+# method: GET
+# url: /arrivals
+
+### response:
 ```json
 {
     "name": "productName",
