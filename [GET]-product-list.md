@@ -1,5 +1,5 @@
 # method: GET
-# url: /products?category=category1&page=0&sortBy=latest
+# url: /product?category=category1&page=0&sortBy=latest
 
 ### response:
 ```json
