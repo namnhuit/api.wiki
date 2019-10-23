@@ -8,12 +8,12 @@
       "name": "productName",
       "short_description": "short description content",
       "price": {
-        "origin": 100000,
+        "origin": 100000.00,
         "sale": {
           "start_date": "2008-11-11 13:23:44",
           "end_date": "2008-11-11 13:23:44",
-          "percent": 50,
-          "price": 50000,
+          "percent": 50.00,
+          "price": 50000.00,
           "desc": "sale description"
         }
       },
