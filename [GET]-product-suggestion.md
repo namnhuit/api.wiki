@@ -1,5 +1,5 @@
 # method: GET
-# url: /product/suggestion/{current_product_id}
+# url: /product/suggestion/{current_display_product_id}
 
 ### response:
 ```json
